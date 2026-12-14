@@ -1,2 +1,4 @@
 .claude
-clamav-gui
+/clamav-gui
+/dist/
+/internal/app/payload/*.gz

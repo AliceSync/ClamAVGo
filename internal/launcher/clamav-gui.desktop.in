@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ClamAV Desktop
+Name[zh_CN]=ClamAV 桌面版
+Comment=Scan files and check installed package integrity
+Comment[zh_CN]=扫描文件和检查已安装的软件包
+Icon=clamav-gui
+Terminal=false
+Categories=System;Security;
+StartupWMClass=clamav-gui
